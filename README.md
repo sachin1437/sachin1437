@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Sachin%20Gupta&fontColor=ffffff&fontSize=62&fontAlignY=40&desc=Computer%20Vision%20%7C%20Real-Time%20Systems%20%7C%20Applied%20ML&descAlignY=62&descSize=18&animation=fadeIn" alt="Sachin Gupta banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=sachin1437&fontColor=ffffff&fontSize=62&fontAlignY=40&desc=Computer%20Vision%20%7C%20Real-Time%20Systems%20%7C%20Applied%20ML&descAlignY=62&descSize=18&animation=fadeIn" alt="sachin1437 banner" />
 </p>
 
 <p align="center">
@@ -12,7 +12,6 @@
   <a href="https://www.linkedin.com/in/sachin-gupta1420/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.kaggle.com/sachingupta07"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
   <a href="https://twitter.com/sachingupta07_"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"></a>
-  <a href="mailto:sachingupta1437@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/sachin1437?tab=followers"><img src="https://img.shields.io/github/followers/sachin1437?style=for-the-badge&logo=github&label=Followers&color=24243e" alt="GitHub followers"></a>
 </p>
 
@@ -21,11 +20,11 @@
 ## 👋 About me
 
 ```text
-name        : Sachin Gupta
+handle      : sachin1437
 studying    : MCA, Lovely Professional University (2025 - 2027)
 focus       : computer vision, real-time systems, backends
 shipped     : a detection system that ran in a real hotel
-working on  : child-safety protections for NearHi, bigger sign language dataset
+working on  : NearHi launch and safety, bigger sign language dataset
 looking for : AI/ML and software engineering roles
 ```
 
@@ -39,14 +38,17 @@ looking for : AI/ML and software engineering roles
 
 <p align="center">
   <a href="https://nearhi.in"><img src="https://img.shields.io/badge/LIVE-nearhi.in-22C55E?style=for-the-badge" alt="Live at nearhi.in"></a>
+  <a href="https://github.com/sachin1437/NearHi"><img src="https://img.shields.io/badge/Code-GitHub-24243e?style=for-the-badge&logo=github" alt="NearHi code"></a>
 </p>
 
 An Omegle-style random chat and video platform with one twist: you set a radius, and you only match with people inside it.
 
 - **Geo matching:** Redis geo queries pair users within the distance they choose
+- **Rooms:** public or link-only group chats (text up to 30 people, video up to 6) with Google sign-in; owners set the rules and can remove or ban people
+- **Safety:** adults only, with a report button and automatic screening in random chat
 - **Real-time:** WebSocket signaling and WebRTC peer-to-peer video, with a TURN relay for restrictive networks
 - **Deployed:** FastAPI backend on AWS EC2 with an Elastic IP, behind Cloudflare on a custom domain
-- **Next:** child-safety protections before wider sharing
+- **Next:** stronger child-safety protections and testing before a wider launch
 
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
@@ -78,6 +80,8 @@ An Omegle-style random chat and video platform with one twist: you set a radius,
       <h3>🤟 SignBridge</h3>
       <p>Indian Sign Language recognition with MediaPipe Holistic landmarks and a BiLSTM.</p>
       <p>90.6% accuracy across 19 gesture classes, trained on a dataset I annotated myself.</p>
+      <p>Presented a preliminary signer-independent study at ASCI2026.</p>
+      <p><a href="https://github.com/sachin1437/SignBridge">View code</a></p>
       <p>
         <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white">
         <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
@@ -122,7 +126,7 @@ An Omegle-style random chat and video platform with one twist: you set a radius,
 
 ## 📫 Get in touch
 
-Email me at sachingupta1437@gmail.com or send a message on [LinkedIn](https://www.linkedin.com/in/sachin-gupta1420/).
+Send me a message on [LinkedIn](https://www.linkedin.com/in/sachin-gupta1420/).
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
