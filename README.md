@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=sachin1437&fontColor=ffffff&fontSize=62&fontAlignY=40&desc=Computer%20Vision%20%7C%20Real-Time%20Systems%20%7C%20Applied%20ML&descAlignY=62&descSize=18&animation=fadeIn" alt="sachin1437 banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Sachin%20Gupta&fontColor=ffffff&fontSize=62&fontAlignY=40&desc=Computer%20Vision%20%7C%20Real-Time%20Systems%20%7C%20Applied%20ML&descAlignY=62&descSize=18&animation=fadeIn" alt="Sachin Gupta banner" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 ## 👋 About me
 
 ```text
-handle      : sachin1437
+name        : Sachin Gupta
 studying    : MCA, Lovely Professional University (2025 - 2027)
 focus       : computer vision, real-time systems, backends
 shipped     : a detection system that ran in a real hotel
